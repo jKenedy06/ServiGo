@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "223513488748",
+    "project_id": "servigo-2639d",
+    "storage_bucket": "servigo-2639d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:223513488748:android:69babdfb2d7ab6a2049749",
+        "android_client_info": {
+          "package_name": "com.example.servigo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDeUs4nclC_5mb1pPjiumYKvMuHglE9CSo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
